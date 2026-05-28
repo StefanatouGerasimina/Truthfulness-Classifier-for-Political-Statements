@@ -2,8 +2,6 @@
 
 A machine learning system for binary truthfulness detection on the LIAR benchmark dataset. The pipeline combines RoBERTa semantic embeddings with handcrafted metadata features, optimised via Bayesian hyperparameter search, and produces SHAP-backed natural-language explanations per prediction.
 
-> Stefanatou Gerasimina — Data Science Challenge, Satalia 2025
-
 ---
 
 ## Table of Contents
